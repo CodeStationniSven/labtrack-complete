@@ -45,3 +45,18 @@ tmp/
 
 # Nested .git folders
 **/.git/
+
+# Large binaries / tools (should not be in source)
+cloudflared.exe
+*.exe
+*.msi
+*.dmg
+*.iso
+*.zip
+*.tar.gz
+*.mp3
+*.mp4
+*.wav
+*.bin
+*.so
+*.dylib

@@ -1,29 +1,16 @@
 ﻿# LabTrack - Complete Archive (All Versions)
 
 **Owner:** @CodeStationniSven
-**Archive ID:** `COMPLETE-20261205-ARCHIVE`
 **Assembled:** 2026-12-05
-**Contains:** 14 labtrack versions + complete backend and frontend source
+**Contains:** 14 labtrack versions (backend + frontend source)
 
 ---
 
-## About this archive
+## About
 
-This repository contains **the entire LabTrack project history** - every version folder preserved intact, along with complete backend (.NET 8) and frontend (React + Vite + TS) source.
+Consolidated master archive of the entire LabTrack project history. Each version folder is intact and self-contained.
 
-Unlike the iteration repos in the LABTRACK-IS organization, this is a **consolidated master archive** stored under the project owner's personal account for permanent reference.
-
-## Folder structure
-
-Each `labtrack X` folder is a self-contained project:
-
-    labtrack X/
-      backend/        - .NET 8 C# source
-      frontend/       - React + Vite + TypeScript source
-      README.md       - version-specific docs
-      CHANGELOG-*.md  - version-specific changelog
-
-## Version folders included
+## Version folders
 
 - `labtrack 1/`
 - `labtrack 10/`
@@ -40,38 +27,38 @@ Each `labtrack X` folder is a self-contained project:
 - `labtrack 8/`
 - `labtrack 9/`
 
-## Aggregate inventory (across all versions)
+## Aggregate inventory
 
 | Component | Total |
 |-----------|-------|
-| Versions included | 14 |
+| Versions | 14 |
 | Backend controllers | 409 |
 | Backend services | 238 |
 | Backend entities | 448 |
 | EF migrations | 135 |
-| C# source files | 0 |
+| C# source files | 5677 |
 | TS/TSX source files | 910 |
 
 ## Per-version breakdown
 
 | Version | Ctrl | Svc | Ent | Mig | C# | TS |
 |---------|------|-----|-----|-----|-----|-----|
-| labtrack 1 | 29 | 17 | 32 | 5 | 0 | 81 |
-| labtrack 10 | 29 | 17 | 32 | 10 | 0 | 55 |
-| labtrack 11 | 29 | 17 | 32 | 10 | 0 | 55 |
-| labtrack 12 | 30 | 17 | 32 | 10 | 0 | 56 |
-| labtrack 13 | 30 | 17 | 32 | 10 | 0 | 55 |
-| labtrack 14 | 30 | 17 | 32 | 10 | 0 | 55 |
-| labtrack 2 | 29 | 17 | 32 | 10 | 0 | 81 |
-| labtrack 3 | 29 | 17 | 32 | 10 | 0 | 76 |
-| labtrack 4 | 29 | 17 | 32 | 10 | 0 | 77 |
-| labtrack 5 | 29 | 17 | 32 | 10 | 0 | 77 |
-| labtrack 6 | 29 | 17 | 32 | 10 | 0 | 78 |
-| labtrack 7 | 29 | 17 | 32 | 10 | 0 | 54 |
-| labtrack 8 | 29 | 17 | 32 | 10 | 0 | 55 |
-| labtrack 9 | 29 | 17 | 32 | 10 | 0 | 55 |
+| labtrack 1 | 29 | 17 | 32 | 5 | 467 | 81 |
+| labtrack 10 | 29 | 17 | 32 | 10 | 350 | 55 |
+| labtrack 11 | 29 | 17 | 32 | 10 | 350 | 55 |
+| labtrack 12 | 30 | 17 | 32 | 10 | 352 | 56 |
+| labtrack 13 | 30 | 17 | 32 | 10 | 352 | 55 |
+| labtrack 14 | 30 | 17 | 32 | 10 | 352 | 55 |
+| labtrack 2 | 29 | 17 | 32 | 10 | 459 | 81 |
+| labtrack 3 | 29 | 17 | 32 | 10 | 459 | 76 |
+| labtrack 4 | 29 | 17 | 32 | 10 | 459 | 77 |
+| labtrack 5 | 29 | 17 | 32 | 10 | 459 | 77 |
+| labtrack 6 | 29 | 17 | 32 | 10 | 459 | 78 |
+| labtrack 7 | 29 | 17 | 32 | 10 | 459 | 54 |
+| labtrack 8 | 29 | 17 | 32 | 10 | 350 | 55 |
+| labtrack 9 | 29 | 17 | 32 | 10 | 350 | 55 |
 
-## How to work with a specific version
+## How to run a version
 
 ### Backend
 
@@ -85,19 +72,17 @@ Each `labtrack X` folder is a self-contained project:
     npm install
     npm run dev
 
-## Important notes
+## Notes
 
-- **Secrets are excluded** - `appsettings.Development.json`, `.env`, `*.pfx`, `*.pem`, etc. are not tracked
-- **Build artifacts excluded** - `bin/`, `obj/`, `node_modules/`, `dist/` are not tracked
-- **To run**: copy `appsettings.Example.json` to `appsettings.Development.json` and fill in your own values
-- **Nested git folders**: each version was previously a separate git repo; nested `.git` folders are backed up as `.git_backup_for_monorepo`
+- Secrets excluded (`.env`, `appsettings.Development.json`, `*.pfx`, etc.)
+- Build artifacts excluded (`bin/`, `obj/`, `node_modules/`, `dist/`)
+- Large binaries excluded (`*.exe`, `*.msi`, `cloudflared.exe`)
+- To run: copy `appsettings.Example.json` to `appsettings.Development.json`
 
 ## Origin
 
 Individual version repos: https://github.com/LABTRACK-IS
 
-This archive preserves everything under `@CodeStationniSven` as the complete reference.
-
 ---
 
-Archive assembled 2026-12-05 13:56:30
+Archive assembled 2026-12-05 14:01:49
