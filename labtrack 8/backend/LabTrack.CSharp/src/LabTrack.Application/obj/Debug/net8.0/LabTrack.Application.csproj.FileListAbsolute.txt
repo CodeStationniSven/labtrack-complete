@@ -1,0 +1,16 @@
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Application\bin\Debug\net8.0\LabTrack.Application.deps.json
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Application\bin\Debug\net8.0\LabTrack.Application.dll
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Application\bin\Debug\net8.0\LabTrack.Application.pdb
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Application\bin\Debug\net8.0\LabTrack.Domain.dll
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Application\bin\Debug\net8.0\LabTrack.Domain.pdb
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Application\obj\Debug\net8.0\LabTrack.Application.csproj.AssemblyReference.cache
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Application\obj\Debug\net8.0\LabTrack.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Application\obj\Debug\net8.0\LabTrack.Application.AssemblyInfoInputs.cache
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Application\obj\Debug\net8.0\LabTrack.Application.AssemblyInfo.cs
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Application\obj\Debug\net8.0\LabTrack.Application.csproj.CoreCompileInputs.cache
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Application\obj\Debug\net8.0\LabTrack.B6005734.Up2Date
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Application\obj\Debug\net8.0\LabTrack.Application.dll
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Application\obj\Debug\net8.0\refint\LabTrack.Application.dll
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Application\obj\Debug\net8.0\LabTrack.Application.pdb
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Application\obj\Debug\net8.0\ref\LabTrack.Application.dll
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Application\obj\Debug\net8.0\LabTrack.Application.sourcelink.json

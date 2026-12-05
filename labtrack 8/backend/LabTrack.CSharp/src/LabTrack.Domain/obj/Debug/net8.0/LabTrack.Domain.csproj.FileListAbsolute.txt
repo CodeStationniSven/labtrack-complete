@@ -1,0 +1,12 @@
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Domain\bin\Debug\net8.0\LabTrack.Domain.deps.json
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Domain\bin\Debug\net8.0\LabTrack.Domain.dll
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Domain\bin\Debug\net8.0\LabTrack.Domain.pdb
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Domain\obj\Debug\net8.0\LabTrack.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Domain\obj\Debug\net8.0\LabTrack.Domain.AssemblyInfoInputs.cache
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Domain\obj\Debug\net8.0\LabTrack.Domain.AssemblyInfo.cs
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Domain\obj\Debug\net8.0\LabTrack.Domain.csproj.CoreCompileInputs.cache
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Domain\obj\Debug\net8.0\LabTrack.Domain.dll
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Domain\obj\Debug\net8.0\refint\LabTrack.Domain.dll
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Domain\obj\Debug\net8.0\LabTrack.Domain.pdb
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Domain\obj\Debug\net8.0\ref\LabTrack.Domain.dll
+C:\labtrack\backend\LabTrack.CSharp\src\LabTrack.Domain\obj\Debug\net8.0\LabTrack.Domain.sourcelink.json
