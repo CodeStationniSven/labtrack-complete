@@ -1,0 +1,47 @@
+﻿# Secrets
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+appsettings.Local.json
+appsettings.Production.json
+appsettings.*.local.json
+!appsettings.Example.json
+*.pfx
+*.p12
+*.pem
+*.key
+secrets.json
+
+# Build output
+bin/
+obj/
+node_modules/
+dist/
+build/
+.vite/
+*.user
+*.suo
+*.cache
+*.log
+.vs/
+.idea/
+
+# Backups
+_backup*/
+_*backup*/
+*.bak
+*.bak2
+*.bak-*
+cleanup-*.txt
+archives/
+temp/
+tmp/
+*.db
+*.sqlite
+
+# Nested git backups (from monorepo prep)
+.git_backup_for_monorepo/
+
+# Nested .git folders
+**/.git/

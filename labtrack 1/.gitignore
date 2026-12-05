@@ -1,0 +1,52 @@
+﻿# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.vscode/launch.json
+*.dll
+*.pdb
+*.cache
+
+# Node
+node_modules/
+dist/
+build/
+.vite/
+*.tsbuildinfo
+.eslintcache
+
+# Secrets
+.env
+.env.*.local
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+*.pfx
+*.p12
+*.pem
+
+# Logs
+logs/
+*.log
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.idea/
+
+# Backup folders
+_backup*/
+_*backup*/
+_import_backup_*/
+_git_setup_backup_*/
+_new_repo_backup_*/
+archives/
+temp/
+tmp/
